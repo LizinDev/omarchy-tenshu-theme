@@ -4,9 +4,9 @@ A muted dark theme for [Omarchy](https://omarchy.org) 4 (Quattro), named for the
 keep it was drawn from: a *tenshu* under a full moon, banners at its foot, windows lit
 from within.
 
-The deepest green of the set. Where the other three sit on indigo, teal-black and
-blue-slate, this one is a forest-dark green — and it is the only one with a **cool
-accent**, taken from the moonlight rather than from a lamp.
+The deepest green of the set. Where the others sit on indigo, teal-black, blue-slate
+and plum-black, this one is a forest-dark green. With Yokocho, it is one of two themes
+with a **cool accent**, this one taken from the moonlight rather than from a lamp.
 
 ![preview](preview.png)
 
@@ -24,7 +24,7 @@ Installing applies the theme right away. To switch back to it later, run
 | Role | Hex | |
 |---|---|---|
 | background | `#101a16` | terminals, bar, popups, menus |
-| foreground | `#b4bfae` | all body text — 9.31:1 on background |
+| foreground | `#b4bfae` | all body text, 9.31:1 on background |
 | accent | `#acd095` | borders, shortcuts, selected rows |
 | selection | `#24332c` | text selection, btop meters |
 | muted | `#4d5d53` | ANSI bright-black, dividers |
@@ -54,7 +54,7 @@ look alike. Moving the accent to the moonlight instead puts 59.5 ΔE between the
 
 ## Backgrounds
 
-Only `3-tenshu-void.png` ships here — a plain gradient generated from the palette. The
+Only `3-tenshu-void.png` ships here: a plain gradient generated from the palette. The
 theme was designed against a piece of pixel art, but that is someone else's work and is
 not redistributed. Drop your own in:
 
@@ -69,12 +69,12 @@ omarchy theme bg set ~/.config/omarchy/backgrounds/tenshu/1-tenshu.png
 
 **Installed from a git clone, this theme loses `hyprland.lua`.** Omarchy drops every
 `.lua`, terminal config and `vscode.json` from a cloned theme, because each names
-something to run. The palette and the border gradient survive — they live in
-`colors.toml` — but not the window shadows.
+something to run. The palette and the border gradient survive (they live in
+`colors.toml`), but not the window shadows.
 
 **`shell.*.toml` overrides replace their whole section, they don't merge.** Each file
 here restates the complete section, and its hex values are frozen copies of
-`colors.toml`. Re-sync them if you change the palette — `shell.lock.toml` in particular
+`colors.toml`. Re-sync them if you change the palette. `shell.lock.toml` in particular
 carries `red` twice, as `text-error` and `border-error`.
 
 ## Working on it
@@ -84,7 +84,7 @@ Keep the repo outside `~/.config/omarchy/themes` and symlink it in. A directory 
 symlink is not.
 
 ```bash
-git clone <this-repo> ~/Projects/omarchy-tenshu-theme
+git clone https://github.com/LizinDev/omarchy-tenshu-theme.git ~/Projects/omarchy-tenshu-theme
 ln -s ~/Projects/omarchy-tenshu-theme ~/.config/omarchy/themes/tenshu
 omarchy theme set tenshu
 ```
